@@ -1,4 +1,4 @@
-# multithreaded_traceroute
+# async_traceroute
 
 A from-scratch `traceroute` built for low latency. Uses a **single** raw ICMP
 socket and **fires all 30 hops × 3 probes (90 packets) at once**, then collects
